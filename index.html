@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pragathi Dadigamuwa | Career Portfolio</title>
+<meta name="description" content="Career portfolio of Pragathi Dadigamuwa, Auckland: procurement, supply chain, merchandising and retail operations experience, projects and work samples.">
+<style>
+  :root{
+    --navy:#203D4C; --navy-2:#2E5468; --ink:#242A32; --muted:#5B6773;
+    --line:#E3E8EC; --bg:#F6F8FA; --card:#FFFFFF; --accent:#C7893E; --accent-soft:#FBF3E8;
+    --ok:#2F7D5B; --warn:#B7791F; --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Aptos,"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+  a{color:var(--navy-2)}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+
+  /* nav */
+  header.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .brand{font-weight:700;color:var(--navy);text-decoration:none;letter-spacing:.3px}
+  .nav ul{display:flex;gap:22px;list-style:none}
+  .nav ul a{text-decoration:none;color:var(--ink);font-size:15px}
+  .nav ul a:hover{color:var(--accent)}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:15px;cursor:pointer;color:var(--navy)}
+
+  /* hero */
+  .hero{background:linear-gradient(135deg,var(--navy) 0%,#163040 100%);color:#fff;padding:72px 0 64px}
+  .hero .eyebrow{color:#F2C98F;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;font-size:13px}
+  .hero h1{font-size:clamp(34px,5vw,52px);line-height:1.1;margin:10px 0 12px}
+  .hero .role{font-size:clamp(17px,2.2vw,21px);color:#D8E4EB;margin-bottom:18px}
+  .hero p.lead{max-width:720px;color:#E9F0F4;font-size:17px}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
+  .badge{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:14px;color:#fff;background:rgba(255,255,255,.06)}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15px}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.primary:hover{background:#b07630}
+  .btn.ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+  .btn.ghost:hover{background:rgba(255,255,255,.1)}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:-34px;position:relative}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 14px;text-align:center;box-shadow:0 6px 18px rgba(32,61,76,.08)}
+  .stat b{display:block;font-size:26px;color:var(--navy);line-height:1.1}
+  .stat span{font-size:13px;color:var(--muted)}
+
+  /* sections */
+  section{padding:64px 0 10px}
+  .sec-head{margin-bottom:26px}
+  .sec-head .kicker{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:1.4px;text-transform:uppercase}
+  .sec-head h2{font-size:30px;color:var(--navy);margin-top:4px}
+  .sec-head p{color:var(--muted);max-width:720px;margin-top:6px}
+
+  .grid{display:grid;gap:18px}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .card h3{color:var(--navy);font-size:18px;margin-bottom:8px}
+  .card p,.card li{font-size:15px;color:#3A444F}
+  .card ul{padding-left:18px}
+  .icon{width:40px;height:40px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:12px;font-size:18px}
+
+  /* timeline */
+  .tl{position:relative;padding-left:26px}
+  .tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .job{position:relative;margin-bottom:22px}
+  .job::before{content:"";position:absolute;left:-25px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+  .job .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;align-items:baseline}
+  .job .when{font-size:14px;color:var(--muted);font-weight:600}
+  .job .org{color:var(--muted);font-size:15px;margin-bottom:8px}
+  .job ul{padding-left:18px}
+  .job li{margin-bottom:4px}
+  .small-jobs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+
+  /* samples */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+  .chip-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 15px;font-size:14px;cursor:pointer;color:var(--ink)}
+  .chip-btn.active,.chip-btn:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .sample{display:flex;flex-direction:column}
+  .sample .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:2px 8px;margin-bottom:10px;align-self:flex-start}
+  .sample .from{font-size:13px;color:var(--muted);margin-bottom:12px}
+  .sample .note{font-size:12px;color:var(--muted);margin-top:auto;padding-top:12px;font-style:italic}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0}
+  th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line)}
+  th{color:var(--navy);font-size:13px;background:var(--bg)}
+  td.num,th.num{text-align:right}
+  .pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600}
+  .pill.ok{background:#E6F4EE;color:var(--ok)}
+  .pill.warn{background:#FDF2E1;color:var(--warn)}
+  .pill.info{background:#E8EFF4;color:var(--navy-2)}
+  .check{list-style:none;padding:0}
+  .check li{padding-left:24px;position:relative;margin-bottom:5px}
+  .check li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+  .steps{counter-reset:s;list-style:none;padding:0}
+  .steps li{counter-increment:s;position:relative;padding-left:34px;margin-bottom:9px}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:23px;height:23px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .bars{display:flex;align-items:flex-end;gap:6px;height:110px;margin:10px 0 4px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+  .bars div{flex:1;background:var(--navy-2);border-radius:4px 4px 0 0;position:relative}
+  .bars div.f{background:var(--accent)}
+  .bar-lbl{display:flex;gap:6px;font-size:11px;color:var(--muted)}
+  .bar-lbl span{flex:1;text-align:center}
+  .legend{font-size:12px;color:var(--muted);display:flex;gap:14px;margin-top:6px}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:middle}
+  .formula{background:var(--bg);border-radius:10px;padding:10px 12px;font-size:14px;margin-top:10px}
+  .flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;margin:8px 0}
+  .flow span{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:5px 9px}
+  .flow em{color:var(--accent);font-style:normal;font-weight:700}
+  .hidden{display:none !important}
+
+  /* skills */
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px}
+  .skill-group h3{font-size:16px;margin-bottom:10px;color:var(--navy)}
+
+  /* projects */
+  .proj .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+  .proj a.more{display:inline-block;margin-top:10px;font-weight:600;font-size:14px;text-decoration:none;color:var(--accent)}
+  .proj a.more:hover{text-decoration:underline}
+
+  /* edu */
+  .edu .when{font-size:14px;color:var(--muted);font-weight:600}
+
+  /* contact */
+  .contact{background:var(--navy);color:#fff;border-radius:20px;padding:40px;margin:64px 0 40px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center}
+  .contact h2{font-size:28px;margin-bottom:8px}
+  .contact p{color:#D8E4EB}
+  .contact ul{list-style:none}
+  .contact li{margin-bottom:10px;font-size:15px}
+  .contact a{color:#F2C98F}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 40px}
+
+  @media (max-width:960px){
+    .stats{grid-template-columns:repeat(3,1fr)}
+    .g4{grid-template-columns:repeat(2,1fr)}
+    .g3{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:700px){
+    .nav ul{display:none;position:absolute;top:62px;left:0;right:0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line)}
+    .nav ul.open{display:flex}
+    .nav ul a{display:block;padding:12px 22px}
+    .menu-btn{display:block}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .g4,.g3,.g2,.small-jobs,.contact{grid-template-columns:1fr}
+    .contact{padding:28px}
+  }
+  @media print{header.nav,.filters,.btns{display:none}.hero{padding:30px 0}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Pragathi Dadigamuwa</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">Menu</button>
+    <ul id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#samples">Work samples</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">Career Portfolio · Auckland, New Zealand</div>
+    <h1>Pragathi Dadigamuwa</h1>
+    <div class="role">Procurement &amp; Supply Chain &nbsp;|&nbsp; Merchandising &amp; Category &nbsp;|&nbsp; Retail Operations</div>
+    <p class="lead">I keep products, suppliers, stock and customers moving. I have 5+ years of combined experience across global apparel product development, New Zealand retail operations and business administration. I focus on accurate data, reliable follow-through and solving problems before they reach the customer.</p>
+    <div class="badges">
+      <span class="badge">Open work visa (Post-Study) to Oct 2029</span>
+      <span class="badge">Available immediately</span>
+      <span class="badge">Master of Digital Business, EIT</span>
+      <span class="badge">NZ Restricted Driver Licence</span>
+    </div>
+    <div class="btns">
+      <a class="btn primary" href="mailto:pragathidadigamuwa15@gmail.com">Email me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/pragathi-dadigamuwa" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="#samples">See work samples</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>30+</b><span>apparel styles delivered</span></div>
+    <div class="stat"><b>10,000+</b><span>units per bulk order</span></div>
+    <div class="stat"><b>50+</b><span>purchase orders approved weekly</span></div>
+    <div class="stat"><b>10+</b><span>suppliers managed</span></div>
+    <div class="stat"><b>1,000+</b><span>online orders fulfilled</span></div>
+    <div class="stat"><b>3.88</b><span>GPA, First Class Honours</span></div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="sec-head">
+      <div class="kicker">What I bring</div>
+      <h2>Skills that transfer to any team</h2>
+      <p>I have worked for a global manufacturer, a busy New Zealand retail store and a small consultancy. The common thread is keeping things organised, accurate and on time.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card"><div class="icon">P</div><h3>Procurement &amp; Purchasing</h3><p>Purchase order approval, supplier quotations, cost-to-target negotiation, MOQs and lead times, supplier follow-up.</p></div>
+      <div class="card"><div class="icon">S</div><h3>Supply Chain &amp; Inventory</h3><p>Stocktakes, replenishment, stock transfers, inbound shipment tracking, demand forecasting and Open-to-Buy.</p></div>
+      <div class="card"><div class="icon">M</div><h3>Merchandising &amp; Category</h3><p>Product development, BOMs and costing, range review, promotions, displays and supplier launches.</p></div>
+      <div class="card"><div class="icon">C</div><h3>Customer &amp; Business Support</h3><p>Customer service, online orders, reporting in Excel, admin and records, training staff, process improvement.</p></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="sec-head">
+      <div class="kicker">Experience</div>
+      <h2>Where I've made an impact</h2>
+    </div>
+    <div class="tl">
+      <div class="job card">
+        <div class="top"><h3>Temporary Duty Manager</h3><span class="when">Mar 2026 – Nov 2026</span></div>
+        <div class="org">Big Barrel, Napier · Part-time, alongside full-time Master's study</div>
+        <ul>
+          <li>Reduced stock discrepancies over successive stocktakes of 200+ product lines by bringing in line-by-line invoice checks, a reorganised stockroom and same-day system updates.</li>
+          <li>Kept fast sellers on shelf and cut excess stock by comparing weekly sales with last week and last year and adjusting suggested orders.</li>
+          <li>Fulfilled 1,000+ online and click-and-collect orders, raising courier tracing cases and arranging re-sends or refunds when parcels went missing.</li>
+          <li>Cleared the full short-dated DB Export range through markdowns and transfers between 3–5 stores.</li>
+          <li>Worked with 5+ supplier representatives (Lion, Suntory Oceania, Asahi, Hancock, Mission) on launches and displays, and spotted range gaps that were later ranged.</li>
+          <li>Led shifts, trained new staff, reconciled two tills and resolved 20+ customer contacts per shift.</li>
+        </ul>
+      </div>
+
+      <div class="job card">
+        <div class="top"><h3>Product Development Merchandiser</h3><span class="when">Nov 2023 – Apr 2025</span></div>
+        <div class="org">Brandix Apparel Solutions, Sri Lanka · Lingerie for Calvin Klein (PVH), Harper Wilde and Basic Resources</div>
+        <ul>
+          <li>Delivered 30+ styles, each with bulk orders of 10,000+ units, by running critical-path calendars from sampling through production and shipment.</li>
+          <li>Approved 50+ system-generated purchase orders a week, checking trim quantities against BOMs and stock on hand before release.</li>
+          <li>Brought most label quotations back to or under target cost by comparing 2–3 suppliers in Excel and negotiating price, MOQs and lead times.</li>
+          <li>Protected delivery dates with 10+ trim and packaging suppliers, including in China and India, by splitting shipments, switching suppliers or moving orders to air freight when needed.</li>
+          <li>Kept product data accurate in PLM and helped colleagues move from the legacy Elixir system by testing live orders and writing step-by-step guides.</li>
+        </ul>
+      </div>
+
+      <div class="job card">
+        <div class="top"><h3>Junior Executive</h3><span class="when">Jan 2019 – Dec 2021</span></div>
+        <div class="org">Building Services Consultants &amp; Contractors, Sri Lanka · HVAC consultancy</div>
+        <ul>
+          <li>Supported 50+ clients with quotes and tender documents, tracking enquiries until jobs were confirmed.</li>
+          <li>Ordered equipment and parts, chased deliveries and matched invoices to POs for payment.</li>
+          <li>Kept cash-flow records, petty cash and month-end figures accurate, and set up remote tools so the team kept working through COVID-19.</li>
+        </ul>
+      </div>
+
+      <div class="small-jobs">
+        <div class="job card">
+          <div class="top"><h3>Crew Member – Drive Thru</h3><span class="when">Jun 2025 – Mar 2026</span></div>
+          <div class="org">Burger King NZ</div>
+          <p>Served 50+ customers per shift against speed-of-service targets, handling payments, complaints and refunds.</p>
+        </div>
+        <div class="job card">
+          <div class="top"><h3>Quality Checker (seasonal)</h3><span class="when">Dec 2025 – Jan 2026</span></div>
+          <div class="org">Wattie's</div>
+          <p>Checked beetroot and peach lines against specifications, removed defects and recorded QC checks under food safety rules.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAMPLES -->
+  <section id="samples">
+    <div class="sec-head">
+      <div class="kicker">Work samples</div>
+      <h2>How I work, shown in practice</h2>
+      <p>These are illustrative examples based on tasks I performed in my roles. All figures, codes and names in the tables are hypothetical, so no employer or customer data is shared.</p>
+    </div>
+    <div class="filters" id="filters">
+      <button class="chip-btn active" data-f="all">All</button>
+      <button class="chip-btn" data-f="proc">Procurement</button>
+      <button class="chip-btn" data-f="inv">Inventory &amp; Planning</button>
+      <button class="chip-btn" data-f="merch">Merchandising</button>
+      <button class="chip-btn" data-f="cust">Customer &amp; Operations</button>
+    </div>
+    <div class="grid g3" id="sampleGrid">
+
+      <div class="card sample" data-c="proc">
+        <span class="tag">Procurement</span>
+        <h3>Supplier quote comparison</h3>
+        <div class="from">Based on: label sourcing at Brandix</div>
+        <table>
+          <tr><th>Supplier</th><th class="num">Quote</th><th class="num">vs target</th></tr>
+          <tr><td>Supplier A</td><td class="num">18.50</td><td class="num"><span class="pill warn">+8.8%</span></td></tr>
+          <tr><td>Supplier B</td><td class="num">17.40</td><td class="num"><span class="pill warn">+2.4%</span></td></tr>
+          <tr><td>Supplier C</td><td class="num">16.80</td><td class="num"><span class="pill ok">−1.2%</span></td></tr>
+          <tr><td><b>B, revised</b></td><td class="num"><b>16.90</b></td><td class="num"><span class="pill ok">−0.6%</span></td></tr>
+        </table>
+        <p>Target: 17.00 USD per 1,000 labels. I flag quotes above target, then negotiate price, MOQ and lead time together, not price alone.</p>
+        <div class="note">Illustrative, hypothetical figures.</div>
+      </div>
+
+      <div class="card sample" data-c="proc">
+        <span class="tag">Procurement</span>
+        <h3>Purchase order approval checklist</h3>
+        <div class="from">Based on: 50+ POs approved weekly at Brandix</div>
+        <ul class="check">
+          <li>Style code and season match the order</li>
+          <li>Trim quantity = BOM × order quantity − stock on hand</li>
+          <li>Size ratio and delivery drops are correct</li>
+          <li>Artwork version is approved by the customer</li>
+          <li>Supplier is on the approved list</li>
+          <li>Price matches the agreed costing</li>
+        </ul>
+        <p>Production couldn't proceed without this sign-off, so I checked every line before release.</p>
+        <div class="note">Illustrative checklist.</div>
+      </div>
+
+      <div class="card sample" data-c="proc inv">
+        <span class="tag">Procurement · Inventory</span>
+        <h3>Open-order tracker</h3>
+        <div class="from">Based on: inbound trims from China and India</div>
+        <table>
+          <tr><th>PO</th><th>Item</th><th>ETA</th><th>Status</th></tr>
+          <tr><td>PO-1041</td><td>Woven label</td><td>12 Mar</td><td><span class="pill ok">On track</span></td></tr>
+          <tr><td>PO-1047</td><td>Hang tag</td><td>15 Mar</td><td><span class="pill warn">At risk</span></td></tr>
+          <tr><td>PO-1052</td><td>Gift box</td><td>18 Mar</td><td><span class="pill info">Moved to air</span></td></tr>
+          <tr><td>PO-1038</td><td>Slider</td><td>08 Mar</td><td><span class="pill ok">Received</span></td></tr>
+        </table>
+        <p>When an order was at risk, I escalated early, agreed a recovery date with the supplier and updated the customer.</p>
+        <div class="note">Illustrative, hypothetical POs.</div>
+      </div>
+
+      <div class="card sample" data-c="inv">
+        <span class="tag">Inventory &amp; Planning</span>
+        <h3>Demand forecast &amp; Open-to-Buy</h3>
+        <div class="from">Based on: my self-built Excel buy-plan model</div>
+        <div class="bars" aria-label="Weekly sales chart">
+          <div style="height:52%"></div><div style="height:60%"></div><div style="height:57%"></div><div style="height:68%"></div>
+          <div class="f" style="height:72%"></div><div class="f" style="height:80%"></div><div class="f" style="height:76%"></div><div class="f" style="height:88%"></div>
+        </div>
+        <div class="bar-lbl"><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span><span>W7</span><span>W8</span></div>
+        <div class="legend"><span><i style="background:var(--navy-2)"></i>Actual sales</span><span><i style="background:var(--accent)"></i>Forecast</span></div>
+        <div class="formula"><b>OTB</b> = planned sales 1,200 + planned closing stock 800 − opening stock 900 − on order 300 = <b>800 units</b></div>
+        <a class="more" style="font-size:14px;font-weight:600;color:var(--accent);margin-top:8px;display:inline-block" href="https://docs.google.com/spreadsheets/d/1tJ3_dw3Kaor0We-g9Akxq18MD5hFPY9l/edit?usp=sharing" target="_blank" rel="noopener">Open the Excel model →</a>
+        <div class="note">Illustrative, hypothetical figures.</div>
+      </div>
+
+      <div class="card sample" data-c="inv cust">
+        <span class="tag">Inventory · Operations</span>
+        <h3>Stocktake accuracy improvement</h3>
+        <div class="from">Based on: 200+ product lines at Big Barrel</div>
+        <ol class="steps">
+          <li>Check every supplier invoice line by line against the delivery</li>
+          <li>Reorganise the stockroom so each line has one home</li>
+          <li>Count section by section, not all at once</li>
+          <li>Update the system the same day</li>
+          <li>Lower reorder quantities on slow sellers</li>
+        </ol>
+        <p><b>Result:</b> stock discrepancies fell over successive stocktakes.</p>
+        <div class="note">Process summary from my role.</div>
+      </div>
+
+      <div class="card sample" data-c="merch">
+        <span class="tag">Merchandising</span>
+        <h3>Weekly range review</h3>
+        <div class="from">Based on: sales reviews at Big Barrel</div>
+        <table>
+          <tr><th>Line</th><th class="num">vs LW</th><th class="num">vs LY</th><th>Action</th></tr>
+          <tr><td>RTD 10-pack</td><td class="num">+14%</td><td class="num">+9%</td><td><span class="pill ok">Order up</span></td></tr>
+          <tr><td>Whisky 700ml</td><td class="num">+2%</td><td class="num">−1%</td><td><span class="pill info">Hold</span></td></tr>
+          <tr><td>Brandy 1L</td><td class="num">−18%</td><td class="num">−22%</td><td><span class="pill warn">Cut reorder</span></td></tr>
+          <tr><td>Short-dated line</td><td class="num">−30%</td><td class="num">n/a</td><td><span class="pill warn">Markdown / transfer</span></td></tr>
+        </table>
+        <p>I compare each line with last week and last year, then adjust orders, displays or markdowns.</p>
+        <div class="note">Illustrative, hypothetical figures.</div>
+      </div>
+
+      <div class="card sample" data-c="merch">
+        <span class="tag">Merchandising</span>
+        <h3>Product development critical path</h3>
+        <div class="from">Based on: 30+ styles at Brandix</div>
+        <div class="flow">
+          <span>Tech pack</span><em>→</em><span>BOM &amp; costing</span><em>→</em><span>Sampling</span><em>→</em><span>Customer approval</span><em>→</em><span>Trim POs</span><em>→</em><span>Bulk production</span><em>→</em><span>Final QC</span><em>→</em><span>Shipment</span>
+        </div>
+        <p>For each style, I tracked every milestone against the customer's delivery date and acted early when a step slipped.</p>
+        <div class="note">Illustrative workflow.</div>
+      </div>
+
+      <div class="card sample" data-c="cust">
+        <span class="tag">Customer &amp; Operations</span>
+        <h3>Online order issue resolution</h3>
+        <div class="from">Based on: 1,000+ online orders at Big Barrel</div>
+        <div class="flow">
+          <span>Order received</span><em>→</em><span>Pick &amp; pack</span><em>→</em><span>Courier tracking</span><em>→</em><span>Issue?</span><em>→</em><span>Trace case</span><em>→</em><span>Re-send or refund</span><em>→</em><span>Customer updated</span>
+        </div>
+        <p>I raised courier traces and fixed online-versus-shelf stock issues. If a problem needed more, I escalated it to the store manager or head office.</p>
+        <div class="note">Process summary from my role.</div>
+      </div>
+
+      <div class="card sample" data-c="cust proc">
+        <span class="tag">Business Support</span>
+        <h3>Invoice-to-PO matching</h3>
+        <div class="from">Based on: Building Services Consultants &amp; Big Barrel</div>
+        <table>
+          <tr><th>Check</th><th>Result</th></tr>
+          <tr><td>PO number &amp; supplier</td><td><span class="pill ok">Match</span></td></tr>
+          <tr><td>Quantity received</td><td><span class="pill warn">2 short</span></td></tr>
+          <tr><td>Unit price</td><td><span class="pill ok">Match</span></td></tr>
+          <tr><td>Next step</td><td><span class="pill info">Raise with supplier</span></td></tr>
+        </table>
+        <p>I match invoices to POs and deliveries before payment, and follow up any differences with the supplier.</p>
+        <div class="note">Illustrative example.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="sec-head">
+      <div class="kicker">Projects &amp; learning</div>
+      <h2>Always building new skills</h2>
+    </div>
+    <div class="grid g2">
+      <div class="card proj">
+        <h3>SAP S/4HANA Sourcing &amp; Procurement</h3>
+        <div class="meta">SAP Learning · Course completion badge · 2026</div>
+        <p>Created purchase requisitions, purchase orders and goods receipts in an SAP training system.</p>
+        <a class="more" href="https://badger.learning.sap.com/verify/xolec-sebyk-tohid-kados-sekih" target="_blank" rel="noopener">Verify badge →</a>
+      </div>
+      <div class="card proj">
+        <h3>Demand Forecast &amp; Open-to-Buy Model</h3>
+        <div class="meta">Excel · Self-initiated · 2026</div>
+        <p>A retail buy plan with weekly sales and stock forecasts and Open-to-Buy, built with XLOOKUP, SUMIFS, pivot tables and what-if scenarios.</p>
+        <a class="more" href="https://docs.google.com/spreadsheets/d/1tJ3_dw3Kaor0We-g9Akxq18MD5hFPY9l/edit?usp=sharing" target="_blank" rel="noopener">View model →</a>
+      </div>
+      <div class="card proj">
+        <h3>Air New Zealand Digital Transformation Strategy</h3>
+        <div class="meta">Master's capstone · 2026</div>
+        <p>Scored three strategic options with weighted decision analysis, recommended a 24-month roadmap to improve customer experience and efficiency, and presented it to an academic panel.</p>
+      </div>
+      <div class="card proj">
+        <h3>Apparel Export Performance Research</h3>
+        <div class="meta">Honours research · 2025</div>
+        <p>Analysed 315 industry survey responses. The regression model explained 78% of the variation in export performance and led to product and distribution recommendations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="sec-head">
+      <div class="kicker">Skills &amp; tools</div>
+      <h2>What I work with</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card skill-group">
+        <h3>Systems</h3>
+        <div class="chips"><span class="chip">SAP S/4HANA</span><span class="chip">PLM</span><span class="chip">POS</span><span class="chip">nopCommerce</span><span class="chip">SharePoint / OneDrive</span><span class="chip">MS Teams</span></div>
+      </div>
+      <div class="card skill-group">
+        <h3>Data &amp; reporting</h3>
+        <div class="chips"><span class="chip">Advanced Excel</span><span class="chip">Pivot tables</span><span class="chip">XLOOKUP</span><span class="chip">SUMIFS</span><span class="chip">Power Query</span><span class="chip">Power BI</span><span class="chip">KPI reporting</span></div>
+      </div>
+      <div class="card skill-group">
+        <h3>Ways of working</h3>
+        <div class="chips"><span class="chip">Stakeholder management</span><span class="chip">Supplier negotiation</span><span class="chip">Problem solving</span><span class="chip">Process improvement</span><span class="chip">Lean / 5S</span><span class="chip">Attention to detail</span><span class="chip">Training others</span></div>
+      </div>
+      <div class="card skill-group">
+        <h3>Commercial</h3>
+        <div class="chips"><span class="chip">Purchase orders</span><span class="chip">Costing</span><span class="chip">Demand forecasting</span><span class="chip">Open-to-Buy</span><span class="chip">Replenishment</span><span class="chip">Category management</span></div>
+      </div>
+      <div class="card skill-group">
+        <h3>Office &amp; creative</h3>
+        <div class="chips"><span class="chip">Word</span><span class="chip">PowerPoint</span><span class="chip">Outlook</span><span class="chip">Canva</span><span class="chip">AI tools (Copilot, ChatGPT)</span></div>
+      </div>
+      <div class="card skill-group">
+        <h3>Languages</h3>
+        <div class="chips"><span class="chip">English (fluent)</span><span class="chip">Sinhala (fluent)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="sec-head">
+      <div class="kicker">Education</div>
+      <h2>Qualifications</h2>
+    </div>
+    <div class="grid g2">
+      <div class="card edu">
+        <h3>Master of Digital Business (Level 9)</h3>
+        <p>Eastern Institute of Technology (EIT), New Zealand</p>
+        <div class="when">Completed September 2026</div>
+      </div>
+      <div class="card edu">
+        <h3>Bachelor of Management (Honours), Retail Marketing &amp; Branding</h3>
+        <p>CINEC Campus, Sri Lanka · First Class Honours · GPA 3.88/4.00 · Dean's List, 5 semesters</p>
+        <div class="when">Completed January 2025</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <div class="contact" id="contact">
+    <div>
+      <h2>Let's talk</h2>
+      <p>I'm open to roles in procurement, supply chain, inventory, merchandising, buying, retail operations and business support across Auckland. I can start immediately, and referees are available on request.</p>
+    </div>
+    <ul>
+      <li>Email: <a href="mailto:pragathidadigamuwa15@gmail.com">pragathidadigamuwa15@gmail.com</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/pragathi-dadigamuwa" target="_blank" rel="noopener">linkedin.com/in/pragathi-dadigamuwa</a></li>
+      <li>Location: Auckland, New Zealand</li>
+      <li>Work rights: Open work visa (Post-Study) to Oct 2029</li>
+    </ul>
+  </div>
+</div>
+
+<footer>© <span id="yr">2026</span> Pragathi Dadigamuwa · Work samples are illustrative and use hypothetical data.</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const menu = document.getElementById('menu');
+  document.getElementById('menuBtn').addEventListener('click', () => menu.classList.toggle('open'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+  const btns = document.querySelectorAll('#filters .chip-btn');
+  const cards = document.querySelectorAll('#sampleGrid .sample');
+  btns.forEach(b => b.addEventListener('click', () => {
+    btns.forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    const f = b.dataset.f;
+    cards.forEach(c => c.classList.toggle('hidden', f !== 'all' && !c.dataset.c.split(' ').includes(f)));
+  }));
+</script>
+</body>
+</html>
